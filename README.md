@@ -1,4 +1,4 @@
-# ascii-ar-color 
+# ascii-art-color 
 
 koyebola work
 
