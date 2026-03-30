@@ -5,13 +5,13 @@ import (
 	"testing"
 )
 
-// helper to count lines
+// helper to count lines.
 func lineCount(s string) int {
 	if s == "" {
 		return 0
 	}
 
-	// split the strings into lines using newline
+	// split the strings into lines using newline.
 	lines := strings.Split(s, "\n")
 
 	// remove last empty line caused by final \n
