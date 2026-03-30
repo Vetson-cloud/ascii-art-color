@@ -40,3 +40,6 @@ go run . --color=<color> <substring> "text"
 * `<color>` → the color you want to apply
 * `<substring>` → the part of the text to be colored
 * `"text"` → the full input text to be displayed as ASCII art
+=======
+# ascii-ar-color
+
