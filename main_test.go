@@ -14,7 +14,7 @@ func lineCount(s string) int {
 	// split the strings into lines using newline.
 	lines := strings.Split(s, "\n")
 
-	// remove last empty line caused by final \n
+	// remove last empty line caused by final \n.
 	if lines[len(lines)-1] == "" {
 		lines = lines[:len(lines)-1]
 	}
