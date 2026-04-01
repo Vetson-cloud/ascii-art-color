@@ -21,7 +21,7 @@ It takes text input along with arguments such as color, substring, and formattin
 
 3. Supports multiple color formats:
 
-   * RGB (e.g., `rgb(255,0,0)`)
+   * RGB (e.g., `rgb(255, 0, 140)`)
    * HSL
    * ANSI color codes
 
