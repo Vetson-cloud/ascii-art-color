@@ -87,6 +87,8 @@ func getColorCode(color string) string {
 		return "\033[36m"
 	case "white":
 		return "\033[37m"
+	case "orange":
+        return "\033[38;2;255;165;0m"
 	default:
 		return ""
 	}
